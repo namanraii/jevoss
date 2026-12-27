@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.4.0](https://github.com/mertkayacs/jevoss/compare/v0.3.0...v0.4.0) (2026-12-27)
+
+
+### Features
+
+* **cli:** make bootstrap samples and seed configurable for compare ([#76](https://github.com/mertkayacs/jevoss/issues/76)) ([9f51c9e](https://github.com/mertkayacs/jevoss/commit/9f51c9e4cae9baac906ec24dd1375992baa851f9))
+* **eval:** add --decisions-out to save decisions for compare ([#82](https://github.com/mertkayacs/jevoss/issues/82)) ([bcb0d67](https://github.com/mertkayacs/jevoss/commit/bcb0d678adebee215bdbd9d4b079eb0b708edd81))
+* **eval:** add type and language breakdown tables ([#84](https://github.com/mertkayacs/jevoss/issues/84)) ([a14e818](https://github.com/mertkayacs/jevoss/commit/a14e81820440a6dad654c3b20e62e09f82793b8b))
+* **probes:** add options for the size of each probe ([#83](https://github.com/mertkayacs/jevoss/issues/83)) ([5058f54](https://github.com/mertkayacs/jevoss/commit/5058f543ec2d2851e5e69dd17d56eaaa28c6eee0))
+
+
+### Bug Fixes
+
+* **cli:** reject invalid worker counts before running commands ([#86](https://github.com/mertkayacs/jevoss/issues/86)) ([b8cc3ab](https://github.com/mertkayacs/jevoss/commit/b8cc3ab76358cb17fc496fdeb13e888c43ea8f93))
+* **cli:** reject negative suite limits before loading data ([#85](https://github.com/mertkayacs/jevoss/issues/85)) ([3d6e624](https://github.com/mertkayacs/jevoss/commit/3d6e6248c37cb20f3661a39214efb5d0ab77eaa4))
+* **probes:** send abstain in determinism requests for unknown targets ([#80](https://github.com/mertkayacs/jevoss/issues/80)) ([0c2e004](https://github.com/mertkayacs/jevoss/commit/0c2e004dec97b66e5d65dac23e5b62549b221752))
+
 ## [0.3.0](https://github.com/mertkayacs/jevoss/compare/v0.2.1...v0.3.0) (2026-12-26)
 
 
